@@ -54,6 +54,7 @@ Superstore_sales_Analysis/
 │   └── SuperstoreSales (1).ipynb
 │
 ├── LICENSE                          # MIT License
+├── requirements.txt                 # Python dependencies
 └── README.md                        # Project overview and documentation
 ```
 
