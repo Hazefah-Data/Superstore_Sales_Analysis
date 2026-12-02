@@ -76,9 +76,86 @@ This document covers:
 
 ## Dataset Information
 
+**File:** Sample - Superstore (1).csv
 
+| Column              | Description                                      |
+|---------------------|--------------------------------------------------|
+| Date                | Order date and ship date                         |
+| segment             | Customer / corporate                             |
+| country             | United states                                    |
+| state               | List of all the states                           |
+| sales               | Sales in $                                       |
+| quantity            | Amount purchased                                 |
+| discount            | discount rate                                    |
+| profit              | profit in $                                      |
 
+---
 
+## Key Findings from the Analysis
+
+### Overall Total sales
+- **New York City** 256368 shows the highest overall total sales
+
+### Most Profitable cities 
+- **New York City** Leads in profit 62036 along with sales
+- **Philadelphia** Ranks in top 5 cities for sales 109077, however occurs a loss of -13837 in profit
+
+### Statistical Insights
+-  The small T-statistic (-0.8556) and large P-value (0.3923) indicate that there is no statistically significant difference in profit per order between Consumer (25.84) and Corporate (30.46) customers
+-  This confirms that variations in order profitability across these customer segments are driven by random chance rather than structural segment differences, suggesting that profit optimization efforts should focus on factors like discount levels or product categories rather than segment-specific pricing strategies.
+
+---
+
+## How to Run the Analysis
+
+1. Clone the repository:
+```bash
+https://github.com/Hazefah-Data/Superstore_Sales_Analysis.git
+cd Superstore_Sales_Analysis
+```
+
+2. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Open the Jupyter Notebook:
+   ```bash
+   jupyter notebook "Notebooks/SuperstoreSales (1).ipynb"
+   ```
+
+---
+
+## Technologies Used
+
+- **Python**
+- **Pandas** – data loading and manipulation
+- **NumPy** – numerical operations
+- **Matplotlib & Seaborn** – data visualization
+- **SciPy** – statistical tests (t-test)
+- **Scikit-learn** – linear regression
+- **Statsmodels** – time-series seasonal decomposition
+- **Jupyter Notebook** – interactive analysis and documentation
+
+---
+
+## Visual Outputs
+
+Graph screenshots and key visualizations from the notebook are stored in the `Assets/` folder.  
+A complete written report (including both code explanations and visuals) is available as a PDF in the `Docs/` folder.  
+A detailed explanation of the full analysis methodology can be found in [`Docs/ANALYSIS_APPROACH.md`](Docs/ANALYSIS_APPROACH.md).
+
+---
+
+## License
+
+This project is released under the **MIT License**. See the [LICENSE](LICENSE) file for full details.
+
+---
+
+## Author
+
+**Hazefah Irfan** [Click Here](https://github.com/Hazefah-Data) 
 
 
 
